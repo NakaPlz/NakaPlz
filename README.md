@@ -1,6 +1,6 @@
 # ☻
 
-## 
+## AI Developer, Software Engineering
 
 ### Founder GP Galpa.
 
