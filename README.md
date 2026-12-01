@@ -1,5 +1,20 @@
-## ☻
+# ☻
 
+## 
+
+### Founder GP Galpa.
+
+### Actualmente trabajando en:
+
+- aturnados.com.ar
+- andina.ar
+
+### Aprendiendo:
+
+- Rust
+
+
+### 
 <!--
 **NakaPlz/NakaPlz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
