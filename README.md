@@ -1,20 +1,15 @@
-# ☻
-
-## AI Developer, Software Engineering
-
-### Founder GP Galpa.
-
+# ☻ AI Developer & Software Engineering
+## Co-Founder de GP Galpa (gpgalpa.com.ar)
 ### Actualmente trabajando en:
-
 - aturnados.com.ar
 - andina.ar
-
+- y un proyecto privado ;)
 ### Aprendiendo:
-
 - Rust
+- UI/UX Basics...
 
+pronto...
 
-### 
 <!--
 **NakaPlz/NakaPlz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
